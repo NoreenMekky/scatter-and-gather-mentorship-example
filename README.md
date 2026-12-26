@@ -120,7 +120,3 @@ src/main/java/com/example/flights/
 ├── model/Flight.java
 └── service/FlightService.java
 ```
-
-## Learning notes
-
-The default executor used by `supplyAsync()` is typically the common ForkJoinPool. The controller waits for all three results before returning. A real booking application would need an appropriate executor for blocking API calls, timeouts, error handling, availability checks and a supported Spring Boot version. Spring Boot 2.7.18 is used here solely for Java 8 compatibility.
